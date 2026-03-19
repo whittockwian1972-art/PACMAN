@@ -1,0 +1,5 @@
+{
+  "name": "Pac-Man Clone",
+  "description": "A classic arcade-style Pac-Man game built with React and Canvas.",
+  "requestFramePermissions": []
+}
